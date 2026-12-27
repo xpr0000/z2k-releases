@@ -1,7 +1,10 @@
 {
-  "Version": "2.7.8",
-  "Url": "https://github.com/bliknabypass777/z2k-releases/releases/download/v2.7.8/Z2K_FPS.exe",
-  "Sha256": "ae6a414ccd064e092dff7c420d31327fc2ec238a60850814724252acbed9f029",
-  "Notes": "Wyłączono Windows Spotlight, sugestie w Ustawieniach oraz Wiadomości na pasku zadań ;  Zablokowano udostępnianie list języków stronom WWW ;  Wyłączono udostępnianie między urządzeniami ;  Wyłączono spersonalizowane podpowiedzi na podstawie danych diagnostycznych ;  Wyłączono śledzenie ostatnio otwieranych dokumentów ;  Wyłączono aparat na ekranie blokady ;  Wyłączono historię schowka ;  Wyłączono pomoc zdalną ;  Skonfigurowano powiadomienia (toasty), rekomendacje w Start, rozszerzenia plików, Autoodtwarzanie i dźwięk startu ;  Całkowicie wyłączono Centrum powiadomień ;  Skonfigurowano szybkie przełączanie użytkowników, przycisk obszaru roboczego pióra, pole wyszukiwania i Widok zadań na pasku zadań, ikonę Osoby, dymki synchronizacji w chmurze oraz podpowiedź Układów okien ;  Wyłączono automatyczne łączenie z otwartymi hotspotami Wi-Fi, wizualne potwierdzenie dotyku oraz ustawiono NumLock po zalogowaniu ;  Wyłączono skrót Narratora (Win+Ctrl+Enter) chroniący przed przypadkowym uruchomieniem w grach ;  Dodano czyszczenie c",
-  "Signature": "nAq4jAtNhZxMIQP1Ak3cUqGoa7/2QvGINR5ZUJn5AN5uWAhSzfcid1KDKXlrCfcuUz0vI56nbZyvaSgzn0xg7w=="
+  "Version": "2.8.0",
+  "Url": "https://github.com/xpr0000/z2k-releases/releases/download/v2.8.0/Z2K_FPS.exe",
+  "Sha256": "0f9dd78180e09107d2e043d002d101cd45c8cc37c1f72411540663cfb014ee43",
+  "Notes": "",
+  "Signature": "oseXmT9hBNgkCUyzqdvBsbUccvaYp+uNl98H/+qcrEMwdphJRkQ8sDyhp5d0LF+h9Uri1aS8PDaMX7D9uGVMwg==",
+  "minSupportedVersion": "",
+  "forceUpdate": true,
+  "policySignature": "oc43zOmCHeXxdktnMWkukMDDFWQ+QkMrx1khZ1Y10XRUgrZFW9v7+6xuKl+mMTEEAvx7K4Osm0T7aAliB/vSxg=="
 }
